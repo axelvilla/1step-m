@@ -1,0 +1,35 @@
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+.card {
+    background: var(--card-bg);
+    padding: 3rem;
+    border-radius: 1rem;
+    border: 1px solid var(--border);
+    text-align: center;
+    width: 100%;
+    max-width: 350px;
+}
+
+.main {
+    border-color: var(--primary);
+    background: linear-gradient(180deg, rgba(59, 130, 246, 0.05), var(--card-bg));
+}
+
+.amount {
+    font-size: 2rem;
+    font-weight: 700;
+    margin: 1rem 0;
+    color: var(--foreground);
+}
+
+.guarantee {
+    text-align: center;
+    font-size: 1.1rem;
+    color: var(--muted);
+}

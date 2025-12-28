@@ -1,0 +1,51 @@
+.split {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.col {
+    padding: 3rem;
+    border-radius: 1rem;
+    border: 1px solid transparent;
+}
+
+.isFor {
+    background: rgba(16, 185, 129, 0.05);
+    /* Emerald tint */
+    border-color: rgba(16, 185, 129, 0.2);
+}
+
+.notFor {
+    background: rgba(239, 68, 68, 0.05);
+    /* Red tint */
+    border-color: rgba(239, 68, 68, 0.2);
+}
+
+.col ul {
+    list-style: none;
+    margin-top: 1.5rem;
+}
+
+.col ul li {
+    margin-bottom: 1rem;
+    padding-left: 2rem;
+    position: relative;
+    font-size: 1.1rem;
+}
+
+.isFor ul li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: var(--success);
+    font-weight: bold;
+}
+
+.notFor ul li::before {
+    content: "×";
+    position: absolute;
+    left: 0;
+    color: var(--error);
+    font-weight: bold;
+}

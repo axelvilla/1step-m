@@ -1,0 +1,41 @@
+.bentoGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.bentoItem {
+    background: var(--card-bg);
+    padding: 2rem;
+    border-radius: 1rem;
+    border: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    min-height: 200px;
+    transition: border-color 0.2s, transform 0.2s;
+}
+
+.bentoItem:hover {
+    border-color: var(--primary);
+    transform: translateY(-4px);
+}
+
+.icon {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    display: block;
+}
+
+.bentoItem h3 {
+    margin-bottom: 0.5rem;
+    font-size: 1.25rem;
+}
+
+@media (min-width: 768px) {
+    .bentoGrid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
