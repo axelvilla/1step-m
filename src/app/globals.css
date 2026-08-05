@@ -128,10 +128,6 @@ h3 {
   font-weight: 600;
 }
 
-.text-muted-dark {
-  color: var(--muted-on-dark);
-}
-
 .text-muted-light {
   color: var(--muted-on-light);
 }

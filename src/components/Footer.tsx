@@ -10,7 +10,7 @@ export default function Footer() {
                     <Link href="https://forms.gle/t9RpSoLcChZciZpUA" target="_blank" className="pill-btn pill-btn-light">
                         Ver si mi negocio califica →
                     </Link>
-                    <p className={styles.copy}>© 2025 1step.</p>
+                    <p className={styles.copy}>© 2026 1step.</p>
                 </Reveal>
             </div>
         </footer>
