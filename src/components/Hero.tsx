@@ -1,26 +1,25 @@
 import Link from 'next/link';
 import styles from './Hero.module.css';
-import { HeroIllustration } from '@/components/illustrations';
+import Reveal from '@/components/Reveal';
 
 export default function Hero() {
     return (
-        <section className={styles.hero}>
+        <section className={`${styles.hero} section-dark`}>
             <div className={`container ${styles.inner}`}>
-                <div className={styles.copy}>
-                    <span className="eyebrow">Software operativo</span>
-                    <h1 className={styles.title}>
-                        Eliminamos procesos manuales en <span className="accent-italic">negocios de servicios</span>
-                    </h1>
+                <Reveal>
+                    <span className="eyebrow eyebrow-dark">1step — tecnología operativa</span>
+                    <h1 className={styles.title}>Tu operación.<br />Sin fricción.</h1>
                     <p className={styles.subtitle}>
-                        Construimos software operativo a medida que ahorra tiempo y dinero.<br />
-                        <span className="text-muted">Sin agencias. Sin humo. Sin contratos largos.</span>
+                        Software a medida, automatizaciones y un asistente de IA propio para que tu negocio deje de perder tiempo en tareas manuales.
                     </p>
-                    <Link href="https://forms.gle/t9RpSoLcChZciZpUA" target="_blank" className="link-action">
+                    <Link href="https://forms.gle/t9RpSoLcChZciZpUA" target="_blank" className="pill-btn pill-btn-dark">
                         Ver si mi negocio califica →
                     </Link>
-                </div>
-                <HeroIllustration className={styles.illustration} />
+                </Reveal>
             </div>
+            <svg className={styles.wave} viewBox="0 0 1440 100" preserveAspectRatio="none" aria-hidden="true">
+                <path d="M0,50 C240,90 480,10 720,45 C960,80 1200,20 1440,50 L1440,100 L0,100 Z" fill="var(--bg-light)" />
+            </svg>
         </section>
     );
 }
