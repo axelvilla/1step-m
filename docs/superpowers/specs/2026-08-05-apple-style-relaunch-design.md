@@ -82,9 +82,9 @@ Se reutiliza `src/components/icons.tsx` del rediseño anterior (line icons strok
 
 `src/components/illustrations.tsx` (los triángulos abstractos del rediseño editorial) **deja de usarse** — ni el nuevo Hero ni la nueva sección de Servicios lo necesitan (el Hero Apple-style es puramente tipográfico + wave; M.A.I.L.O usa la foto real del producto en su lugar). El archivo se elimina.
 
-### Assets pendientes
+### Assets
 
-- **Foto real de M.A.I.L.O**: el usuario la compartió en el chat de brainstorming, pero no existe todavía como archivo en el repo. Antes de poder implementar la tarea de la sección M.A.I.L.O, hace falta que el usuario la guarde en `public/images/mailo-device.jpg` (o la comparta como archivo para que se guarde ahí). Esto se marca como bloqueante solo para esa tarea puntual, no para el resto del plan.
+- **Foto real de M.A.I.L.O**: resuelta. Guardada en `public/images/mailo-device.png` (foto de producto limpia, sin personas — el dispositivo circular montado en el techo con el aro RGB y el isotipo de 1step).
 
 ## Arquitectura de contenido (reemplaza toda la página)
 
