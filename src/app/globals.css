@@ -8,8 +8,8 @@
   --primary: #2F5D45;
   /* Verde bosque */
   --primary-hover: #254A38;
-  --muted: #7A7566;
-  /* Gris cálido */
+  --muted: #686254;
+  /* Gris cálido (contraste AA sobre --background y --background-alt) */
   --border: #DDD6C7;
   --success: #2F5D45;
   --error: #8B4A3A;

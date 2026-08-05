@@ -4,7 +4,7 @@ type IconProps = {
 
 export function IconCross({ className }: IconProps) {
     return (
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" className={className}>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" className={className} aria-hidden="true">
             <line x1="6" y1="6" x2="18" y2="18" />
             <line x1="18" y1="6" x2="6" y2="18" />
         </svg>
@@ -13,7 +13,7 @@ export function IconCross({ className }: IconProps) {
 
 export function IconHourglass({ className }: IconProps) {
     return (
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className={className}>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className={className} aria-hidden="true">
             <path d="M6 3h12L7 21h10L6 3z" />
         </svg>
     );
@@ -21,7 +21,7 @@ export function IconHourglass({ className }: IconProps) {
 
 export function IconTrendDown({ className }: IconProps) {
     return (
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className={className}>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className={className} aria-hidden="true">
             <polyline points="4,6 10,14 14,10 20,18" />
             <polyline points="14,18 20,18 20,12" />
         </svg>
@@ -30,7 +30,7 @@ export function IconTrendDown({ className }: IconProps) {
 
 export function IconScatter({ className }: IconProps) {
     return (
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" className={className}>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" className={className} aria-hidden="true">
             <circle cx="5" cy="6" r="1.4" />
             <circle cx="14" cy="4" r="1.4" />
             <circle cx="19" cy="10" r="1.4" />
@@ -43,7 +43,7 @@ export function IconScatter({ className }: IconProps) {
 
 export function IconGear({ className }: IconProps) {
     return (
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" className={className}>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" className={className} aria-hidden="true">
             <circle cx="12" cy="12" r="4" />
             <line x1="12" y1="2" x2="12" y2="5" />
             <line x1="12" y1="19" x2="12" y2="22" />
@@ -59,7 +59,7 @@ export function IconGear({ className }: IconProps) {
 
 export function IconLayout({ className }: IconProps) {
     return (
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className={className}>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className={className} aria-hidden="true">
             <rect x="3.5" y="4" width="17" height="16" rx="1.5" />
             <line x1="3.5" y1="9" x2="20.5" y2="9" />
         </svg>
@@ -68,7 +68,7 @@ export function IconLayout({ className }: IconProps) {
 
 export function IconBolt({ className }: IconProps) {
     return (
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className={className}>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className={className} aria-hidden="true">
             <polygon points="13,2 4,14 11,14 10,22 20,9 13,9" />
         </svg>
     );
@@ -76,7 +76,7 @@ export function IconBolt({ className }: IconProps) {
 
 export function IconLink({ className }: IconProps) {
     return (
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className={className}>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className={className} aria-hidden="true">
             <path d="M9 15l6-6" />
             <path d="M8 17a4 4 0 0 1 0-6l2-2a4 4 0 0 1 6 0" />
             <path d="M16 9a4 4 0 0 1 0 6l-2 2a4 4 0 0 1-6 0" />
@@ -86,7 +86,7 @@ export function IconLink({ className }: IconProps) {
 
 export function IconShield({ className }: IconProps) {
     return (
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className={className}>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className={className} aria-hidden="true">
             <path d="M12 3l7 3v6c0 5-3.5 8-7 9-3.5-1-7-4-7-9V6z" />
         </svg>
     );
@@ -94,7 +94,7 @@ export function IconShield({ className }: IconProps) {
 
 export function IconCheck({ className }: IconProps) {
     return (
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className={className}>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" className={className} aria-hidden="true">
             <polyline points="4,13 9,18 20,6" />
         </svg>
     );
