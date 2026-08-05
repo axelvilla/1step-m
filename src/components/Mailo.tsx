@@ -35,6 +35,7 @@ export default function Mailo() {
                             <div className={styles.priceAmount}>USD 600</div>
                             <div className={styles.priceLabel}>hardware, pago único</div>
                         </div>
+                        <div className={styles.priceSeparator} aria-hidden="true">+</div>
                         <div>
                             <div className={styles.priceAmount}>USD 30<span className={styles.per}>/mes</span></div>
                             <div className={styles.priceLabel}>suscripción</div>

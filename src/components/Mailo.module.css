@@ -64,10 +64,18 @@
     margin-top: 0.25rem;
 }
 
+.priceSeparator {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--muted-on-dark);
+    align-self: flex-start;
+    margin-top: 0.1rem;
+}
+
 .imageWrap {
     border-radius: var(--radius-card);
     overflow: hidden;
-    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+    box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.1), 0 30px 80px rgba(0, 0, 0, 0.6);
 }
 
 .image {
