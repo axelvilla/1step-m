@@ -3,98 +3,43 @@
     min-height: 100vh;
     display: flex;
     align-items: center;
-    justify-content: center;
-    overflow: hidden;
-    padding-top: 120px;
+    padding-top: 140px;
     padding-bottom: 4rem;
 }
 
-.pill {
-    display: inline-block;
-    padding: 0.5rem 1rem;
-    background: rgba(37, 99, 235, 0.1);
-    border: 1px solid rgba(37, 99, 235, 0.2);
-    color: var(--primary);
-    border-radius: 9999px;
-    font-size: 0.875rem;
-    font-weight: 600;
-    margin-bottom: 2rem;
+.inner {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 3rem;
+    align-items: center;
+}
+
+.copy {
+    max-width: 560px;
 }
 
 .title {
-    max-width: 900px;
-    margin: 0 auto 2rem;
-}
-
-.highlight {
-    background: linear-gradient(to right, #60A5FA, #2563EB);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
+    margin-bottom: 1.5rem;
 }
 
 .subtitle {
-    font-size: 1.25rem;
-    color: var(--foreground);
-    margin-bottom: 3rem;
-    max-width: 650px;
-    margin-left: auto;
-    margin-right: auto;
+    font-size: 1.15rem;
+    margin-bottom: 2.5rem;
     line-height: 1.6;
 }
 
-.muted {
-    color: var(--muted);
-    display: block;
-    margin-top: 0.5rem;
-    font-size: 1.1rem;
-}
-
-.actions {
-    display: flex;
-    justify-content: center;
-    gap: 1rem;
-    margin-bottom: 4rem;
-}
-
-.heroImageContainer {
-    position: relative;
-    max-width: 1000px;
-    margin: 0 auto;
-    border-radius: 12px;
-    overflow: hidden;
-    box-shadow: 0 0 50px rgba(37, 99, 235, 0.15);
-    border: 1px solid rgba(255, 255, 255, 0.1);
-    animation: float 6s ease-in-out infinite;
-}
-
-.heroImage {
+.illustration {
     width: 100%;
-    height: auto;
-    display: block;
+    max-width: 420px;
+    margin: 0 auto;
 }
 
-.glow {
-    position: absolute;
-    top: 30%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    width: 800px;
-    height: 800px;
-    background: radial-gradient(circle, rgba(37, 99, 235, 0.15) 0%, transparent 60%);
-    z-index: -1;
-    pointer-events: none;
-}
-
-@keyframes float {
-    0% {
-        transform: translateY(0px);
+@media (min-width: 900px) {
+    .inner {
+        grid-template-columns: 3fr 2fr;
     }
 
-    50% {
-        transform: translateY(-10px);
-    }
-
-    100% {
-        transform: translateY(0px);
+    .illustration {
+        margin: 0;
     }
 }
