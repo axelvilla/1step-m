@@ -5,10 +5,10 @@ export default function Footer() {
     return (
         <footer id="califica" className={styles.footer}>
             <div className="container text-center">
-                <Link href="https://forms.gle/t9RpSoLcChZciZpUA" target="_blank" className={styles.ctaButton}>
-                    Ver si mi negocio califica
+                <Link href="https://forms.gle/t9RpSoLcChZciZpUA" target="_blank" className="link-action">
+                    Ver si mi negocio califica →
                 </Link>
-                <p className={styles.copy}>&copy; 2025 1step.</p>
+                <p className={styles.copy}>© 2025 1step.</p>
             </div>
         </footer>
     );

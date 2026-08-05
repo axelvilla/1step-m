@@ -1,43 +1,12 @@
 .footer {
-    padding: 8rem 0 4rem;
-    background: radial-gradient(circle at center, rgba(59, 130, 246, 0.1), transparent 70%);
+    padding: 6rem 0 3rem;
     border-top: 1px solid var(--border);
 }
 
-.ctaButton {
-    display: inline-block;
-    background-color: var(--primary);
-    color: white;
-    padding: 1.5rem 3rem;
-    border-radius: 0.5rem;
-    font-size: 1.5rem;
-    font-weight: 700;
-    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
-    transition: transform 0.2s, box-shadow 0.2s;
-    animation: pulse 2s infinite;
-}
-
-.ctaButton:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 10px 15px -3px rgba(37, 99, 235, 0.4);
-}
-
 .copy {
-    margin-top: 4rem;
+    margin-top: 3rem;
     color: var(--muted);
-    font-size: 0.875rem;
-}
-
-@keyframes pulse {
-    0% {
-        box-shadow: 0 0 0 0 rgba(37, 99, 235, 0.7);
-    }
-
-    70% {
-        box-shadow: 0 0 0 15px rgba(37, 99, 235, 0);
-    }
-
-    100% {
-        box-shadow: 0 0 0 0 rgba(37, 99, 235, 0);
-    }
+    font-size: 0.8rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
 }
