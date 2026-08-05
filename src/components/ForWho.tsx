@@ -5,28 +5,33 @@ import Reveal from '@/components/Reveal';
 export default function ForWho() {
     return (
         <section className="section">
-            <div className={`container ${styles.split}`}>
+            <div className="container">
                 <Reveal>
-                    <div className={`card ${styles.col}`}>
-                        <h2>Es para:</h2>
-                        <ul>
-                            <li>
-                                <IconCheck className={styles.checkIcon} />
-                                Negocios de servicios que ya facturan
-                            </li>
-                        </ul>
-                    </div>
+                    <h2 className="text-center">¿Para quién es esto?</h2>
                 </Reveal>
-                <Reveal delayMs={80}>
-                    <div className={`card ${styles.col}`}>
-                        <h2>No es para:</h2>
-                        <ul>
-                            <li><IconCross className={styles.crossIcon} />Emprendedores sin ingresos</li>
-                            <li><IconCross className={styles.crossIcon} />Ideas sin operación real</li>
-                            <li><IconCross className={styles.crossIcon} />Quien busca lo más barato</li>
-                        </ul>
-                    </div>
-                </Reveal>
+                <div className={styles.split}>
+                    <Reveal>
+                        <div className={`card ${styles.col}`}>
+                            <h3>Es para:</h3>
+                            <ul>
+                                <li>
+                                    <IconCheck className={styles.checkIcon} />
+                                    Negocios de servicios que ya facturan
+                                </li>
+                            </ul>
+                        </div>
+                    </Reveal>
+                    <Reveal delayMs={80}>
+                        <div className={`card ${styles.col}`}>
+                            <h3>No es para:</h3>
+                            <ul>
+                                <li><IconCross className={styles.crossIcon} />Emprendedores sin ingresos</li>
+                                <li><IconCross className={styles.crossIcon} />Ideas sin operación real</li>
+                                <li><IconCross className={styles.crossIcon} />Quien busca lo más barato</li>
+                            </ul>
+                        </div>
+                    </Reveal>
+                </div>
             </div>
         </section>
     );
