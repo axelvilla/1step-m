@@ -17,12 +17,6 @@ export default function Reveal({ children, className, delayMs = 0 }: RevealProps
         const node = ref.current;
         if (!node) return;
 
-        const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-        if (prefersReducedMotion) {
-            setVisible(true);
-            return;
-        }
-
         const observer = new IntersectionObserver(
             ([entry]) => {
                 if (entry.isIntersecting) {
