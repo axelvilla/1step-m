@@ -1,33 +1,43 @@
+import Link from 'next/link';
 import styles from './Included.module.css';
-import { IconGear, IconLayout, IconBolt, IconLink, IconShield } from '@/components/icons';
+import { IconGear, IconLayout, IconBolt } from '@/components/icons';
+import Reveal from '@/components/Reveal';
 
-const items = [
-    { icon: IconGear, title: 'Backend propio', desc: 'No usamos plantillas.' },
-    { icon: IconLayout, title: 'Frontend simple', desc: 'Diseño usable y limpio.' },
-    { icon: IconBolt, title: 'Automatizaciones', desc: 'Reales y efectivas.' },
-    { icon: IconLink, title: 'Integraciones', desc: 'Conectamos lo necesario.' },
-    { icon: IconShield, title: 'Soporte y mantenimiento', desc: 'Garantía de funcionamiento.' },
+const services = [
+    { icon: IconGear, title: 'Software a medida', desc: 'Sistemas internos diseñados para tu operación. Sin plantillas, sin límites de alcance.' },
+    { icon: IconLayout, title: 'Páginas web', desc: 'Sitios rápidos y bien construidos que representan tu marca como corresponde.' },
+    { icon: IconBolt, title: 'Automatizaciones', desc: 'Conectamos tus herramientas para que el trabajo se haga solo.' },
 ];
 
 export default function Included() {
     return (
         <section className="section">
             <div className="container">
-                <h2 className="text-center">Qué incluye</h2>
-                <div className={styles.list}>
-                    {items.map((item, index) => {
-                        const Icon = item.icon;
+                <Reveal>
+                    <span className="eyebrow eyebrow-light text-center">Así lo resolvemos</span>
+                    <h2 className="text-center">Qué hacemos</h2>
+                </Reveal>
+                <div className={`grid grid-4 ${styles.grid}`}>
+                    {services.map((service, index) => {
+                        const Icon = service.icon;
                         return (
-                            <div className={styles.row} key={item.title}>
-                                <span className={styles.number}>{String(index + 1).padStart(2, '0')}</span>
-                                <Icon className={styles.icon} />
-                                <div>
-                                    <h3>{item.title}</h3>
-                                    <p className="text-muted">{item.desc}</p>
+                            <Reveal key={service.title} delayMs={index * 80}>
+                                <div className={`card ${styles.card}`}>
+                                    <Icon className={styles.icon} />
+                                    <h3>{service.title}</h3>
+                                    <p className="text-muted-light">{service.desc}</p>
                                 </div>
-                            </div>
+                            </Reveal>
                         );
                     })}
+                    <Reveal delayMs={services.length * 80}>
+                        <Link href="#mailo" className={`card ${styles.card} ${styles.mailoCard}`}>
+                            <span className={styles.mailoBadge}>Nuevo</span>
+                            <h3>M.A.I.L.O</h3>
+                            <p className={styles.mailoDesc}>Tu propio asistente de IA, entrenado con la información de tu empresa.</p>
+                            <span className={styles.mailoLink}>Conocer M.A.I.L.O →</span>
+                        </Link>
+                    </Reveal>
                 </div>
             </div>
         </section>
